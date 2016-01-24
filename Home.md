@@ -1,2 +1,2 @@
 ## Tips
-#### Git/GitHub
+#### [[Git/GitHub]]
