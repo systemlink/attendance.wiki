@@ -1,6 +1,3 @@
-# Gem
-@(自社)[Ruby]
-
 ## gem 'rails', '4.2.0'
 rails本体
 ## gem 'mysql2'
