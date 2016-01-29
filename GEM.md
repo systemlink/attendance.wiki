@@ -44,12 +44,6 @@ jquery-uiをrailsで使うためのGem
 権限チェック用
 ## gem 'json_expressions'
 ？？？
-## gem 'ymir', path: "vendor/engines/ymir"
-フェンリル独自作成
-ファイルアップロード用
-## gem 'ymir_versioning', path: "vendor/engines/ymir_versioning"
-フェンリル独自作成
-ファイルアップロードファイルをバージョン管理する
 ## gem 'momentjs-rails', '>= 2.9.0'
 momentjsをrailsで使うためのGem
 ## gem 'bootstrap3-datetimepicker-rails', '~> 4.0.0'
@@ -85,16 +79,6 @@ AWSの操作
 ## gem 'cloudfront-signer', '~> 2.2'
 
 ## gem 'mini_magick'
-
-## gem 'din_auth', path: "vendor/engines/din_auth"
-
-## gem 'din_redis', path: "vendor/engines/din_redis"
-
-## gem 'din_queue', path: "vendor/engines/din_queue"
-
-## gem 'din_translator', path: "vendor/engines/din_translator"
-
-## gem 'din_email_integration', path: 'vendor/engines/din_email_integration'
 
 ## gem 'faker'
 
@@ -141,4 +125,5 @@ N+1検知
 ## gem 'capistrano-bundler', require: false
 ## gem 'capistrano3-unicorn', require: false
 ## gem 'timecop'
+指定した時間にシステム時間を変更する
 ## gem 'unicorn'
