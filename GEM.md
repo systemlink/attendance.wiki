@@ -85,10 +85,12 @@ AWSの操作
 ## gem 'faker-japanese'
 
 ## gem 'apartment'
+複数スキーマを管理する
 
 ## gem 'default_value_for'
 
 ## gem 'i18n-js', '>= 3.0.0.rc11'
+フロント用のi18n
 
 ## gem 'activerecord-import'
 
