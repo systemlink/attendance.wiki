@@ -127,3 +127,5 @@ N+1検知
 ## gem 'timecop'
 指定した時間にシステム時間を変更する
 ## gem 'unicorn'
+## gem 'bundler'
+Gemfileを管理してくれる
