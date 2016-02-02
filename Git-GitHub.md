@@ -1,7 +1,7 @@
 ## リモート接続先を追加
 
 1. git remote -v # 現在のリモート接続先を確認
-2. git remote add inoh https://github.com/inoh/attendance.git # 最新化元のリモート先を追加 
+2. git remote add inoh https://github.com/inoh/attendance.git # リモート接続先を追加
 
 ## リポジトリ最新化
 
